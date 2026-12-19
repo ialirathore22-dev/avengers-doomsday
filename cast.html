@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Avengers: Doomsday | Cast</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&display=swap">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <a class="logo" href="index.html">DOOMSDAY</a>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="movies.html">Watch First</a>
+      <a href="cast.html" class="on">Cast</a>
+    </nav>
+  </header>
+
+  <main>
+
+    <div class="hero small">
+      <p class="kicker">Who is in it</p>
+      <h1 class="title">The Cast</h1>
+      <p class="tagline">Heroes from four different worlds against one villain</p>
+    </div>
+
+    <section>
+      <h2>Characters</h2>
+      <p class="lead">Tap a button to show one team. Names come from Marvel's announcements.</p>
+
+      <!-- Filter buttons: data-group says which team each button shows -->
+      <div class="filters">
+        <button class="on" data-group="all">All</button>
+        <button data-group="doom">The Villain</button>
+        <button data-group="avengers">Avengers &amp; Allies</button>
+        <button data-group="wakanda">Wakanda &amp; Talokan</button>
+        <button data-group="ff">Fantastic Four</button>
+        <button data-group="xmen">X-Men</button>
+      </div>
+
+      <!-- Each person is a card. data-group is used by the filter buttons. -->
+      <div class="grid">
+
+        <div class="card person" data-group="doom"><div class="avatar">RD</div><div><h3>Robert Downey Jr.</h3><p>Doctor Doom</p></div></div>
+
+        <div class="card person" data-group="avengers"><div class="avatar">CH</div><div><h3>Chris Hemsworth</h3><p>Thor</p></div></div>
+        <div class="card person" data-group="avengers"><div class="avatar">AM</div><div><h3>Anthony Mackie</h3><p>Sam Wilson / Captain America</p></div></div>
+        <div class="card person" data-group="avengers"><div class="avatar">SS</div><div><h3>Sebastian Stan</h3><p>Bucky Barnes</p></div></div>
+        <div class="card person" data-group="avengers"><div class="avatar">CE</div><div><h3>Chris Evans</h3><p>Steve Rogers</p></div></div>
+        <div class="card person" data-group="avengers"><div class="avatar">PR</div><div><h3>Paul Rudd</h3><p>Ant-Man</p></div></div>
+        <div class="card person" data-group="avengers"><div class="avatar">TH</div><div><h3>Tom Hiddleston</h3><p>Loki</p></div></div>
+        <div class="card person" data-group="avengers"><div class="avatar">FP</div><div><h3>Florence Pugh</h3><p>Yelena Belova</p></div></div>
+        <div class="card person" data-group="avengers"><div class="avatar">DH</div><div><h3>David Harbour</h3><p>Red Guardian</p></div></div>
+        <div class="card person" data-group="avengers"><div class="avatar">HJ</div><div><h3>Hannah John-Kamen</h3><p>Ghost</p></div></div>
+        <div class="card person" data-group="avengers"><div class="avatar">WR</div><div><h3>Wyatt Russell</h3><p>John Walker</p></div></div>
+        <div class="card person" data-group="avengers"><div class="avatar">LP</div><div><h3>Lewis Pullman</h3><p>Sentry</p></div></div>
+        <div class="card person" data-group="avengers"><div class="avatar">SL</div><div><h3>Simu Liu</h3><p>Shang-Chi</p></div></div>
+        <div class="card person" data-group="avengers"><div class="avatar">DR</div><div><h3>Danny Ramirez</h3><p>Joaquin Torres / Falcon</p></div></div>
+
+        <div class="card person" data-group="wakanda"><div class="avatar">LW</div><div><h3>Letitia Wright</h3><p>Shuri</p></div></div>
+        <div class="card person" data-group="wakanda"><div class="avatar">WD</div><div><h3>Winston Duke</h3><p>M'Baku</p></div></div>
+        <div class="card person" data-group="wakanda"><div class="avatar">TM</div><div><h3>Tenoch Huerta Mej&iacute;a</h3><p>Namor</p></div></div>
+
+        <div class="card person" data-group="ff"><div class="avatar">PP</div><div><h3>Pedro Pascal</h3><p>Reed Richards / Mister Fantastic</p></div></div>
+        <div class="card person" data-group="ff"><div class="avatar">VK</div><div><h3>Vanessa Kirby</h3><p>Sue Storm / Invisible Woman</p></div></div>
+        <div class="card person" data-group="ff"><div class="avatar">JQ</div><div><h3>Joseph Quinn</h3><p>Johnny Storm / Human Torch</p></div></div>
+        <div class="card person" data-group="ff"><div class="avatar">EM</div><div><h3>Ebon Moss-Bachrach</h3><p>Ben Grimm / The Thing</p></div></div>
+
+        <div class="card person" data-group="xmen"><div class="avatar">PS</div><div><h3>Patrick Stewart</h3><p>Professor X</p></div></div>
+        <div class="card person" data-group="xmen"><div class="avatar">IM</div><div><h3>Ian McKellen</h3><p>Magneto</p></div></div>
+        <div class="card person" data-group="xmen"><div class="avatar">JM</div><div><h3>James Marsden</h3><p>Cyclops</p></div></div>
+        <div class="card person" data-group="xmen"><div class="avatar">RR</div><div><h3>Rebecca Romijn</h3><p>Mystique</p></div></div>
+        <div class="card person" data-group="xmen"><div class="avatar">AC</div><div><h3>Alan Cumming</h3><p>Nightcrawler</p></div></div>
+        <div class="card person" data-group="xmen"><div class="avatar">KG</div><div><h3>Kelsey Grammer</h3><p>Beast</p></div></div>
+        <div class="card person" data-group="xmen"><div class="avatar">CT</div><div><h3>Channing Tatum</h3><p>Gambit</p></div></div>
+
+      </div>
+    </section>
+
+    <section>
+      <h2>Behind the Camera</h2>
+      <div class="grid" style="margin-top:20px">
+        <div class="card"><small>Directors</small><h3>Anthony &amp; Joe Russo</h3><p>Known as the Russo brothers.</p></div>
+        <div class="card"><small>Writer</small><h3>Stephen McFeely</h3><p>Wrote the screenplay.</p></div>
+        <div class="card"><small>Studio</small><h3>Marvel Studios</h3><p>Distributed by Walt Disney Studios.</p></div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    Fan-made website for my ICT project, built with the help of AI. Not connected to Marvel or Disney.<br>
+    HTML &middot; CSS &middot; JavaScript
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

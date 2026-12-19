@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Avengers: Doomsday | Watch First</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&display=swap">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <a class="logo" href="index.html">DOOMSDAY</a>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="movies.html" class="on">Watch First</a>
+      <a href="cast.html">Cast</a>
+    </nav>
+  </header>
+
+  <main>
+
+    <div class="hero small">
+      <p class="kicker">Before you go</p>
+      <h1 class="title">Watch First</h1>
+      <p class="tagline">Marvel's official list: 14 movies and 2 shows</p>
+    </div>
+
+    <!-- Shortcuts -->
+    <section>
+      <h2>No Time? Start Here</h2>
+      <div class="grid" style="margin-top:20px">
+        <div class="card">
+          <small>Fastest path &middot; 2 titles</small>
+          <h3>Endgame + Loki</h3>
+          <p>Joe Russo, one of the directors, said these are the only two you really need: <em>Avengers: Endgame</em> (the Encore version) and the <em>Loki</em> series.</p>
+        </div>
+        <div class="card">
+          <small>Medium path &middot; 5 titles</small>
+          <h3>Add the multiverse</h3>
+          <p>Add <em>Spider-Man: No Way Home</em>, <em>Doctor Strange in the Multiverse of Madness</em> and <em>Deadpool &amp; Wolverine</em> to learn how the multiverse works.</p>
+        </div>
+        <div class="card">
+          <small>Bonus</small>
+          <h3>Spider-Man: Brand New Day</h3>
+          <p>The last MCU movie released before Doomsday (2026). It is not on the official list.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Checklist -->
+    <section>
+      <h2>The Full Checklist</h2>
+      <p class="lead">Tick each one when you finish it. Your progress is saved in this browser.</p>
+
+      <p id="count" style="margin:0 0 8px; font-weight:700; color:#fff">Watched 0 of 16</p>
+      <div class="progress"><i id="bar"></i></div>
+      <p style="margin-top:14px"><button class="btn" id="reset" style="padding:6px 18px; margin:0">Reset list</button></p>
+
+      <div class="grid" style="margin-top:20px">
+
+        <div class="card watch"><input type="checkbox" id="w1"><label for="w1"><span class="yr">2000 &middot; Movie</span><strong>X-Men</strong><span class="why">Meet the original X-Men team that returns in Doomsday.</span></label></div>
+
+        <div class="card watch"><input type="checkbox" id="w2"><label for="w2"><span class="yr">2003 &middot; Movie</span><strong>X2: X-Men United</strong><span class="why">The classic sequel with the same mutant team.</span></label></div>
+
+        <div class="card watch"><input type="checkbox" id="w3"><label for="w3"><span class="yr">2011 &middot; Movie</span><strong>Captain America: The First Avenger</strong><span class="why">Where Steve Rogers, Peggy Carter and Bucky begin.</span></label></div>
+
+        <div class="card watch"><input type="checkbox" id="w4"><label for="w4"><span class="yr">2012 &middot; Movie</span><strong>The Avengers</strong><span class="why">The very first team-up of Earth's mightiest heroes.</span></label></div>
+
+        <div class="card watch"><input type="checkbox" id="w5"><label for="w5"><span class="yr">2018 &middot; Movie</span><strong>Avengers: Infinity War</strong><span class="why">Heroes from every corner of the MCU unite against one huge threat.</span></label></div>
+
+        <div class="card watch"><input type="checkbox" id="w6"><label for="w6"><span class="yr">2019 &middot; Movie</span><strong>Avengers: Endgame</strong><span class="tag ess">ESSENTIAL</span><span class="why">The last Avengers movie. Marvel suggests the Encore re-release, which has extra scenes.</span></label></div>
+
+        <div class="card watch"><input type="checkbox" id="w7"><label for="w7"><span class="yr">2021 &ndash; 2023 &middot; Series</span><strong>Loki</strong><span class="tag ess">ESSENTIAL</span><span class="why">Explains how the multiverse is arranged.</span></label></div>
+
+        <div class="card watch"><input type="checkbox" id="w8"><label for="w8"><span class="yr">2021 &middot; Movie</span><strong>Shang-Chi and the Legend of the Ten Rings</strong><span class="why">Introduces Shang-Chi, who returns in Doomsday.</span></label></div>
+
+        <div class="card watch"><input type="checkbox" id="w9"><label for="w9"><span class="yr">2021 &middot; Movie</span><strong>Spider-Man: No Way Home</strong><span class="tag mv">MULTIVERSE</span><span class="why">What happens when the multiverse is torn open.</span></label></div>
+
+        <div class="card watch"><input type="checkbox" id="w10"><label for="w10"><span class="yr">2022 &middot; Movie</span><strong>Black Panther: Wakanda Forever</strong><span class="why">Shuri, M'Baku and Namor all come back in Doomsday.</span></label></div>
+
+        <div class="card watch"><input type="checkbox" id="w11"><label for="w11"><span class="yr">2022 &middot; Movie</span><strong>Doctor Strange in the Multiverse of Madness</strong><span class="tag mv">MULTIVERSE</span><span class="why">More multiverse rules, plus the story of Wanda Maximoff.</span></label></div>
+
+        <div class="card watch"><input type="checkbox" id="w12"><label for="w12"><span class="yr">2024 &middot; Movie</span><strong>Deadpool &amp; Wolverine</strong><span class="tag mv">MULTIVERSE</span><span class="why">Introduces the TVA and ideas about saving dying worlds.</span></label></div>
+
+        <div class="card watch"><input type="checkbox" id="w13"><label for="w13"><span class="yr">2025 &middot; Movie</span><strong>Captain America: Brave New World</strong><span class="why">See Sam Wilson become a leader as Captain America.</span></label></div>
+
+        <div class="card watch"><input type="checkbox" id="w14"><label for="w14"><span class="yr">2025 &middot; Movie</span><strong>Thunderbolts*</strong><span class="why">The newest team of antiheroes, and the arrival of Sentry.</span></label></div>
+
+        <div class="card watch"><input type="checkbox" id="w15"><label for="w15"><span class="yr">2025 &middot; Movie</span><strong>The Fantastic Four: First Steps</strong><span class="why">Marvel's First Family joins the MCU.</span></label></div>
+
+        <div class="card watch"><input type="checkbox" id="w16"><label for="w16"><span class="yr">2026 &middot; Series</span><strong>VisionQuest</strong><span class="why">The newest Disney+ series on the list. Watch the finale at least.</span></label></div>
+
+      </div>
+      <p class="lead" style="margin-top:24px">Source: the official watch list Marvel shared on Disney+, plus Joe Russo's comments as reported in the press.</p>
+    </section>
+
+  </main>
+
+  <footer>
+    Fan-made website for my ICT project, built with the help of AI. Not connected to Marvel or Disney.<br>
+    HTML &middot; CSS &middot; JavaScript
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

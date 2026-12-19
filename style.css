@@ -1,0 +1,121 @@
+/* ===== 1. Colors and basic settings ===== */
+:root{
+  --bg:#060908; --panel:#0d1411; --green:#27d17f; --gold:#d9b44a;
+  --silver:#d2dbd8; --dim:#8a9a94; --line:#1f2f28;
+  color-scheme:dark;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0; background:var(--bg); color:var(--silver);
+  font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; line-height:1.65;
+}
+/* glowing background that slowly moves */
+body::before{
+  content:""; position:fixed; inset:0; z-index:-1;
+  background:
+    radial-gradient(circle at 15% 10%,#13573a66,transparent 45%),
+    radial-gradient(circle at 88% 85%,#5a45106b,transparent 45%);
+  animation:drift 14s ease-in-out infinite alternate;
+}
+@keyframes drift{to{transform:scale(1.2) translate(-3%,3%)}}
+h1,h2,h3,.logo{font-family:Cinzel,"Trajan Pro",Georgia,serif; letter-spacing:.06em}
+a{color:var(--green)}
+
+/* ===== 2. Header and menu ===== */
+header{
+  position:sticky; top:0; z-index:5;
+  display:flex; flex-wrap:wrap; gap:8px 24px; justify-content:space-between; align-items:center;
+  padding:12px 24px; background:#050807e6; backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.logo{color:var(--gold); font-weight:700; font-size:22px; text-decoration:none}
+nav a{color:var(--silver); text-decoration:none; margin-left:20px; padding:4px 0; border-bottom:2px solid transparent}
+nav a:hover, nav a.on{color:var(--gold); border-color:var(--gold)}
+
+/* ===== 3. Page layout ===== */
+main{max-width:1000px; margin:0 auto; padding:0 20px 50px}
+section{padding:34px 0}
+h2{font-size:28px; color:var(--gold); margin:0 0 6px}
+h2::after{content:""; display:block; width:70px; height:3px; margin-top:8px; background:linear-gradient(90deg,var(--gold),var(--green))}
+.lead{color:var(--dim); margin:10px 0 22px}
+
+/* ===== 4. Hero (big top part of a page) ===== */
+.hero{text-align:center; padding:60px 0 30px}
+.glow{display:inline-block; filter:drop-shadow(0 0 14px #27d17f66); animation:pulse 3s ease-in-out infinite}
+@keyframes pulse{50%{filter:drop-shadow(0 0 32px #27d17fcc)}}
+.hex{clip-path:polygon(50% 0,100% 25%,100% 75%,50% 100%,0 75%,0 25%)}
+.emblem{width:112px; height:126px; background:linear-gradient(145deg,var(--gold),var(--green)); display:grid; place-items:center}
+.emblem span{width:102px; height:116px; background:#06100b; display:grid; place-items:center; font:700 56px Cinzel,Georgia,serif; color:var(--gold)}
+.kicker{letter-spacing:.5em; text-transform:uppercase; color:var(--dim); font-size:14px; margin:14px 0 0}
+.title{
+  font-size:clamp(38px,10vw,92px); line-height:1.05; margin:6px 0; text-transform:uppercase;
+  background:linear-gradient(90deg,#d9b44a,#fff3c4,#27d17f,#d9b44a); background-size:300% 100%;
+  -webkit-background-clip:text; background-clip:text; color:transparent;
+  animation:shine 7s linear infinite;
+}
+@keyframes shine{to{background-position:300% 0}}
+.tagline{font-size:18px; color:var(--silver); margin:6px 0 22px}
+.hero.small{padding:44px 0 6px}
+.hero.small .title{font-size:clamp(32px,7vw,60px)}
+
+/* ===== 5. Buttons ===== */
+.btn{
+  display:inline-block; margin:8px; padding:12px 26px; border-radius:30px; font-weight:700;
+  text-decoration:none; border:2px solid var(--gold); color:var(--gold); transition:.25s; background:transparent;
+  font:inherit; font-weight:700; cursor:pointer;
+}
+.btn.fill{background:var(--gold); color:#1a1400}
+.btn:hover{box-shadow:0 0 22px #d9b44a88; transform:translateY(-2px)}
+
+/* ===== 6. Cards ===== */
+.grid{display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:16px}
+.card{background:var(--panel); border:1px solid var(--line); border-radius:12px; padding:18px; transition:.25s}
+.card:hover{transform:translateY(-5px); border-color:var(--gold); box-shadow:0 10px 30px #d9b44a22}
+.card small{color:var(--green); letter-spacing:.15em; text-transform:uppercase; font-size:12px}
+.card h3{margin:4px 0; color:#fff; font-size:18px}
+.card p{margin:6px 0 0; color:var(--dim); font-size:15px}
+.card a{text-decoration:none}
+
+/* ===== 7. Countdown ===== */
+.count{display:flex; gap:14px; justify-content:center; flex-wrap:wrap}
+.count div{min-width:92px; padding:14px; text-align:center; background:var(--panel); border:1px solid var(--gold); border-radius:12px}
+.count b{display:block; font:700 40px Cinzel,Georgia,serif; color:#fff}
+.count span{font-size:12px; letter-spacing:.2em; text-transform:uppercase; color:var(--dim)}
+
+/* ===== 8. Watch list (movies page) ===== */
+.progress{height:14px; background:#111b16; border:1px solid var(--line); border-radius:10px; overflow:hidden}
+.progress i{display:block; height:100%; width:0; background:linear-gradient(90deg,var(--green),var(--gold)); transition:width .5s}
+.watch{display:flex; gap:14px; align-items:flex-start}
+.watch input{width:24px; height:24px; accent-color:var(--green); margin-top:4px; flex:none; cursor:pointer}
+.watch label{cursor:pointer; display:block}
+.watch label span{display:block}
+.watch .yr{color:var(--green); font-size:12px; letter-spacing:.15em; text-transform:uppercase}
+.watch strong{color:#fff; font-size:18px}
+.watch .why{color:var(--dim); font-size:15px; margin-top:4px}
+.watch input:checked + label{opacity:.5}
+.tag{display:inline-block; font-size:11px; letter-spacing:.12em; padding:2px 8px; border-radius:10px; margin-left:6px; vertical-align:middle}
+.tag.ess{background:var(--gold); color:#1a1400}
+.tag.mv{background:#27d17f33; color:var(--green); border:1px solid var(--green)}
+
+/* ===== 9. Cast page ===== */
+.filters{display:flex; flex-wrap:wrap; gap:8px; margin-bottom:20px}
+.filters button{background:transparent; color:var(--silver); border:1px solid var(--line); padding:8px 16px; border-radius:20px; cursor:pointer; font:inherit}
+.filters button.on, .filters button:hover{border-color:var(--gold); color:var(--gold)}
+.person{display:flex; gap:14px; align-items:center}
+.avatar{flex:none; width:54px; height:54px; border-radius:50%; display:grid; place-items:center; font:700 18px Cinzel,Georgia,serif; color:#06100b; background:var(--gold)}
+.person[data-group="doom"] .avatar{background:var(--green); box-shadow:0 0 16px var(--green)}
+.person[data-group="wakanda"] .avatar{background:#b78cff}
+.person[data-group="ff"] .avatar{background:#4aa8ff}
+.person[data-group="xmen"] .avatar{background:#ff8a5c}
+.person h3{margin:0; font-size:17px}
+.person p{margin:0}
+
+/* ===== 10. Footer ===== */
+footer{text-align:center; padding:26px 16px; color:var(--dim); font-size:13px; border-top:1px solid var(--line)}
+
+/* ===== 11. Small screens ===== */
+@media (max-width:600px){
+  nav a{margin:0 14px 0 0}
+  .hero{padding-top:36px}
+}
