@@ -58,14 +58,32 @@
     <section>
       <h2>Four Worlds, One Enemy</h2>
       <p class="lead">Heroes from different corners of the Marvel universe are pulled into the same fight.</p>
-      <svg class="worlds" viewBox="0 0 760 240" role="img" aria-label="Four circles overlapping: Avengers, Wakanda, Fantastic Four and X-Men">
-        <circle cx="200" cy="105" r="86" fill="#27d17f" fill-opacity=".35" stroke="#27d17f"/>
-        <circle cx="330" cy="105" r="86" fill="#d9b44a" fill-opacity=".35" stroke="#d9b44a"/>
-        <circle cx="430" cy="105" r="86" fill="#4aa8ff" fill-opacity=".35" stroke="#4aa8ff"/>
-        <circle cx="560" cy="105" r="86" fill="#ff8a5c" fill-opacity=".35" stroke="#ff8a5c"/>
-        <text x="200" y="225">AVENGERS</text><text x="330" y="225">WAKANDA</text>
-        <text x="440" y="225">FANTASTIC FOUR</text><text x="570" y="225">X-MEN</text>
-      </svg>
+     <style>
+  .fw-row { display:flex; justify-content:center; flex-wrap:wrap; gap:28px 8px; margin:28px auto 0; max-width:900px; }
+  .fw-item { display:flex; flex-direction:column; align-items:center; width:200px; margin:0 -14px; }
+  .fw-logo { width:190px; height:190px; border-radius:50%; object-fit:cover; object-position:center; background:#000; border:3px solid var(--fw-color); box-shadow:0 0 22px var(--fw-color); transition:transform .2s; }
+  .fw-item:hover .fw-logo { transform:scale(1.05); }
+  .fw-name { margin-top:14px; font-weight:700; letter-spacing:1px; color:#fff; text-align:center; }
+  @media (max-width:700px) { .fw-item { width:150px; margin:0 4px; } .fw-logo { width:140px; height:140px; } }
+</style>
+<div class="fw-row">
+  <div class="fw-item" style="--fw-color:#27d17f">
+    <img class="fw-logo" src="images/logos/avengers.jpg" alt="Avengers logo">
+    <span class="fw-name">AVENGERS</span>
+  </div>
+  <div class="fw-item" style="--fw-color:#d9b44a">
+    <img class="fw-logo" src="images/logos/wakanda.jpg" alt="Black Panther logo, representing Wakanda">
+    <span class="fw-name">WAKANDA</span>
+  </div>
+  <div class="fw-item" style="--fw-color:#4aa8ff">
+    <img class="fw-logo" src="images/logos/fantastic-four.jpg" alt="Fantastic Four logo">
+    <span class="fw-name">FANTASTIC FOUR</span>
+  </div>
+  <div class="fw-item" style="--fw-color:#ff8a5c">
+    <img class="fw-logo" src="images/logos/x-men.jpg" alt="X-Men logo">
+    <span class="fw-name">X-MEN</span>
+  </div>
+</div>
     </section>
 
     <!-- About the movie (no spoilers) -->
